@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="100%" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="edgeCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4338ca" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="1" y="1" width="898" height="208" rx="14" fill="url(#bgGrad)" stroke="#312e81" stroke-width="1.5" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#1e293b" stroke-width="0.7" opacity="0.55">
+    <line x1="0" y1="52" x2="900" y2="52" />
+    <line x1="0" y1="105" x2="900" y2="105" />
+    <line x1="0" y1="158" x2="900" y2="158" />
+    <line x1="150" y1="0" x2="150" y2="210" />
+    <line x1="300" y1="0" x2="300" y2="210" />
+    <line x1="450" y1="0" x2="450" y2="210" />
+    <line x1="600" y1="0" x2="600" y2="210" />
+    <line x1="750" y1="0" x2="750" y2="210" />
+  </g>
+
+  <!-- Ambient Glows -->
+  <circle cx="450" cy="105" r="95" fill="url(#glowCyan)" />
+  <circle cx="720" cy="105" r="80" fill="url(#glowPurple)" />
+
+  <!-- Neural Connections: Layer 1 -> Layer 2 -->
+  <g stroke="url(#edgeCyan)" stroke-width="1.4">
+    <line x1="120" y1="52" x2="310" y2="45" />
+    <line x1="120" y1="52" x2="310" y2="105" />
+    <line x1="120" y1="105" x2="310" y2="45" />
+    <line x1="120" y1="105" x2="310" y2="105" />
+    <line x1="120" y1="105" x2="310" y2="165" />
+    <line x1="120" y1="158" x2="310" y2="105" />
+    <line x1="120" y1="158" x2="310" y2="165" />
+
+    <!-- Layer 2 -> Layer 3 (Core Agentic Hub) -->
+    <line x1="310" y1="45" x2="500" y2="75" />
+    <line x1="310" y1="45" x2="500" y2="135" />
+    <line x1="310" y1="105" x2="500" y2="75" />
+    <line x1="310" y1="105" x2="500" y2="135" />
+    <line x1="310" y1="165" x2="500" y2="75" />
+    <line x1="310" y1="165" x2="500" y2="135" />
+
+    <!-- Layer 3 -> Output Layer -->
+    <line x1="500" y1="75" x2="720" y2="60" />
+    <line x1="500" y1="75" x2="720" y2="105" />
+    <line x1="500" y1="135" x2="720" y2="105" />
+    <line x1="500" y1="135" x2="720" y2="150" />
+  </g>
+
+  <!-- Animated Signal Pulses -->
+  <circle r="3.5" fill="#22d3ee">
+    <animateMotion dur="2.8s" repeatCount="indefinite" path="M120,52 L310,105 L500,75 L720,105" />
+  </circle>
+  <circle r="3.5" fill="#a855f7">
+    <animateMotion dur="3.4s" repeatCount="indefinite" path="M120,158 L310,105 L500,135 L720,150" />
+  </circle>
+  <circle r="3" fill="#38bdf8">
+    <animateMotion dur="3.1s" repeatCount="indefinite" path="M120,105 L310,45 L500,75 L720,60" />
+  </circle>
+
+  <!-- Layer 1 Nodes (Inputs) -->
+  <g fill="#0f172a" stroke="#38bdf8" stroke-width="2">
+    <circle cx="120" cy="52" r="9" />
+    <circle cx="120" cy="105" r="9" />
+    <circle cx="120" cy="158" r="9" />
+  </g>
+
+  <!-- Layer 2 Nodes (RAG & Context) -->
+  <g fill="#0f172a" stroke="#818cf8" stroke-width="2">
+    <circle cx="310" cy="45" r="10" />
+    <circle cx="310" cy="105" r="10" />
+    <circle cx="310" cy="165" r="10" />
+  </g>
+
+  <!-- Layer 3 Nodes (A2A / Reasoning) -->
+  <g fill="#0f172a" stroke="#22d3ee" stroke-width="2.5">
+    <circle cx="500" cy="75" r="12">
+      <animate attributeName="r" values="11;13.5;11" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="500" cy="135" r="12">
+      <animate attributeName="r" values="12;10.5;12" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Layer 4 Nodes (Outputs) -->
+  <g fill="#0f172a" stroke="#a855f7" stroke-width="2.2">
+    <circle cx="720" cy="60" r="9" />
+    <circle cx="720" cy="105" r="11" />
+    <circle cx="720" cy="150" r="9" />
+  </g>
+
+  <!-- Minimal Technical Labels -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94a3b8" text-anchor="middle">
+    <text x="120" y="190">DATA / PROMPTS</text>
+    <text x="310" y="193">RAG &amp; EMBEDDINGS</text>
+    <text x="500" y="190" fill="#22d3ee">AGENTIC &amp; A2A</text>
+    <text x="720" y="190" fill="#c084fc">INFERENCE / TOOLS</text>
+  </g>
+</svg>
