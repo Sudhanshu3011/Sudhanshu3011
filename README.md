@@ -151,6 +151,9 @@
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Why Large Language Models Need Smarter Memory](https://medium.com/@sudhanshushekarkumar/why-large-language-models-need-smarter-memory-479d714719f9?source=rss-6580d5edddcb------2)
+- [LSTM Gates and Architecture](https://medium.com/@sudhanshushekarkumar/lstm-gates-and-architecture-53413527ef77?source=rss-6580d5edddcb------2)
+- [Why RNNs Fail at Memory — And How LSTMs Fix It](https://medium.com/@sudhanshushekarkumar/why-rnns-fail-at-memory-and-how-lstms-fix-it-e1e6c8fc5354?source=rss-6580d5edddcb------2)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
