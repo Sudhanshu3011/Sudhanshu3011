@@ -12,13 +12,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-main
+  cancel-in-progress: false
+
 jobs:
   update-readme-with-blog:
     name: Update README with latest Medium posts
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Pull in latest Medium posts
         uses: gautamkrishnar/blog-post-workflow@v1
